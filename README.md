@@ -33,3 +33,7 @@ The example above shows the happy path. For production, use this checklist. The 
 
 **Ecommerce Job Failure Capture Go: Observability**
 - **Ecommerce Job Failure Capture Go:** Capture on the server (`POST /v1/errors/capture`); scrub PII before sending. Flags (`/v1/flags`), metrics (`/v1/metrics`), and logs (`/v1/logs`) are separate modules that share the same key.
+
+## Further reading
+
+- [Standalone Feature Flag API: How to Compare 3 Checkout Release Signals](docs/standalone-feature-flag-api-how-to-compare-3-chec-123ysq.md)
