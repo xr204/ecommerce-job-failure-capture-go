@@ -36,4 +36,5 @@ The example above shows the happy path. For production, use this checklist. The 
 
 ## Further reading
 
+- [Centralized Structured Logging and Self Serve Search for Silent Scheduled Import Jobs](docs/centralized-structured-logging-and-self-serve-sea-13oq1k.md)
 - [Standalone Feature Flag API: How to Compare 3 Checkout Release Signals](docs/standalone-feature-flag-api-how-to-compare-3-chec-123ysq.md)
